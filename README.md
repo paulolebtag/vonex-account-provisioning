@@ -1,5 +1,7 @@
 # Account Provisioning for a Carrier's Telephony Platform
 
+> I built this service twice: this case covers the first version (Node.js + TypeScript). I later refactored it into Java + Spring Boot with the same API and 0 behavior differences: see [vonex-account-provisioning-java](https://github.com/paulolebtag/vonex-account-provisioning-java).
+
 **Vonex Telecom · 2026 · In production since December 2026**
 Product owner · Process analyst · Product designer · Developer (with Claude Code)
 
@@ -54,7 +56,7 @@ Counts taken from the GitHub API on 2026-12-19.
 | Repository (private) | My commits | My pull requests | Period |
 |---|---|---|---|
 | Provisioning service (Node.js + TypeScript + React) | **76 of 78** | **21** (19 merged) | Oct 19 – Dec 17, 2026 |
-| Java port of the same service (Spring Boot) | **68 of 70** (38 code + 30 merges) | **32** (32 merged) | Dec 14 – Dec 18, 2026 |
+| Java refactor of the same service (Spring Boot), [see the case](https://github.com/paulolebtag/vonex-account-provisioning-java) | **68 of 70** (38 code + 30 merges) | **32** (32 merged) | Dec 14 – Dec 18, 2026 |
 | CI runs on `main` (GitHub Actions) | 71 runs (67 passed) · 68 runs (67 passed) | | |
 
 A few representative pull requests (translated from Portuguese):
@@ -68,11 +70,11 @@ A few representative pull requests (translated from Portuguese):
 - Collapsible side menu that opens over the content on hover
 - Flows: filter by platform and a deploy log
 - Golden master for the Java migration: catalog, compatibility and standard tables
-- Java port: staging check of 18 flows with real writes, 0 differences
+- Java refactor: staging check of 18 flows with real writes, 0 differences
 
 ## Stack
 
-TypeScript · Node.js 24 · React 19 · Vite · SOAP/XML · PostgreSQL · Docker · Kubernetes · Argo CD · GitHub Actions · Java + Spring Boot (port) · Claude Code (agents and skills for process mapping, building and review)
+TypeScript · Node.js 24 · React 19 · Vite · SOAP/XML · PostgreSQL · Docker · Kubernetes · Argo CD · GitHub Actions · Java + Spring Boot (refactor) · Claude Code (agents and skills for process mapping, building and review)
 
 ## Screenshots
 
