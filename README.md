@@ -76,10 +76,6 @@ A few representative pull requests (translated from Portuguese):
 
 TypeScript · Node.js 24 · React 19 · Vite · SOAP/XML · PostgreSQL · Docker · Kubernetes · Argo CD · GitHub Actions · Java + Spring Boot (refactor) · Claude Code (agents and skills for process mapping, building and review)
 
-## Screenshots
-
-Screenshots from the private repositories are being added.
-
 ---
 
 Code is private and owned by Vonex Telecom; this repository documents my contribution. — Paulo Lebtag · [paulo.lebtag.com](https://paulo.lebtag.com) · [linkedin.com/in/paulolebtag](https://linkedin.com/in/paulolebtag)
