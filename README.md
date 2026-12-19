@@ -72,6 +72,18 @@ A few representative pull requests (translated from Portuguese):
 - Golden master for the Java migration: catalog, compatibility and standard tables
 - Java refactor: staging check of 18 flows with real writes, 0 differences
 
+## Screenshots from the private repository
+
+Taken from GitHub while signed in. The organization name, internal platform names and other people are masked (▇▇▇).
+
+**My pull requests in the private repository**
+
+![My pull requests in the private repository](images/pull-requests.png)
+
+**CI runs (GitHub Actions) for each merge**
+
+![CI runs (GitHub Actions) for each merge](images/ci-runs.png)
+
 ## Stack
 
 TypeScript · Node.js 24 · React 19 · Vite · SOAP/XML · PostgreSQL · Docker · Kubernetes · Argo CD · GitHub Actions · Java + Spring Boot (refactor) · Claude Code (agents and skills for process mapping, building and review)
